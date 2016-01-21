@@ -1,4 +1,5 @@
 # Generation1 Attacks
+The links font work so dont click on them
 <div style="visibility: hidden;" class="table-disabled"></div><table id="moves" class="data-table wide-table">
 		<thead>
 			<tr>
@@ -6,61 +7,61 @@
 		</thead>
 		<tbody>
 				<tr class="odd">
-				<td class="cell-icon-string"><a class="ent-name" href="/move/absorb" title="View details for Absorb">Absorb</a></td><td class="cell-icon"><a class="type-icon type-grass" href="/type/grass">Grass</a></td><td class="cell-icon"><i class="icon-move-cat special" title="Special">Special</i></td> <td class="num">20</td> <td class="num">100</td> <td class="num">25</td> 
+				<td class="cell-icon-string"><a class="ent-name" >Absorb</a></td><td class="cell-icon"><a class="type-icon type-grass" >Grass</a></td><td class="cell-icon"><i class="icon-move-cat special" title="Special">Special</i></td> <td class="num">20</td> <td class="num">100</td> <td class="num">25</td> 
 				<td class="long-text">User recovers half the HP inflicted on opponent.</td>
 			</tr><tr class="even">
-				<td class="cell-icon-string"><a class="ent-name" href="/move/acid" title="View details for Acid">Acid</a></td><td class="cell-icon"><a class="type-icon type-poison" href="/type/poison">Poison</a></td><td class="cell-icon"><i class="icon-move-cat special" title="Special">Special</i></td> <td class="num">40</td> <td class="num">100</td> <td class="num">30</td> 
+				<td class="cell-icon-string"><a class="ent-name" >Acid</a></td><td class="cell-icon"><a class="type-icon type-poison">Poison</a></td><td class="cell-icon"><i class="icon-move-cat special" title="Special">Special</i></td> <td class="num">40</td> <td class="num">100</td> <td class="num">30</td> 
 				<td class="long-text">May lower opponent's Special Defense.</td>
 			</tr><tr class="odd">
-				<td class="cell-icon-string"><a class="ent-name" href="/move/acid-armor" title="View details for Acid Armor">Acid Armor</a></td><td class="cell-icon"><a class="type-icon type-poison" href="/type/poison">Poison</a></td><td class="cell-icon"><i class="icon-move-cat status" title="Status">Status</i></td> <td class="num">-</td> <td class="num">-</td> <td class="num">20</td> 
+				<td class="cell-icon-string"><a class="ent-name" title="View details for Acid Armor">Acid Armor</a></td><td class="cell-icon"><a class="type-icon type-poison" >Poison</a></td><td class="cell-icon"><i class="icon-move-cat status" title="Status">Status</i></td> <td class="num">-</td> <td class="num">-</td> <td class="num">20</td> 
 				<td class="long-text">Sharply raises user's Defense.</td>
 			</tr><tr class="even">
-				<td class="cell-icon-string"><a class="ent-name" href="/move/agility" title="View details for Agility">Agility</a></td><td class="cell-icon"><a class="type-icon type-psychic" href="/type/psychic">Psychic</a></td><td class="cell-icon"><i class="icon-move-cat status" title="Status">Status</i></td> <td class="num">-</td> <td class="num">-</td> <td class="num">30</td> 
+				<td class="cell-icon-string"><a class="ent-name" >Agility</a></td><td class="cell-icon"><a class="type-icon type-psychic" >Psychic</a></td><td class="cell-icon"><i class="icon-move-cat status" title="Status">Status</i></td> <td class="num">-</td> <td class="num">-</td> <td class="num">30</td> 
 				<td class="long-text">Sharply raises user's Speed.</td>
 			</tr><tr class="odd">
-				<td class="cell-icon-string"><a class="ent-name" href="/move/amnesia" title="View details for Amnesia">Amnesia</a></td><td class="cell-icon"><a class="type-icon type-psychic" href="/type/psychic">Psychic</a></td><td class="cell-icon"><i class="icon-move-cat status" title="Status">Status</i></td> <td class="num">-</td> <td class="num">-</td> <td class="num">20</td> 
+				<td class="cell-icon-string"><a class="ent-name" >Amnesia</a></td><td class="cell-icon"><a class="type-icon type-psychic" >Psychic</a></td><td class="cell-icon"><i class="icon-move-cat status" title="Status">Status</i></td> <td class="num">-</td> <td class="num">-</td> <td class="num">20</td> 
 				<td class="long-text">Sharply raises user's Special Defense.</td>
 			</tr><tr class="even">
-				<td class="cell-icon-string"><a class="ent-name" href="/move/aurora-beam" title="View details for Aurora Beam">Aurora Beam</a></td><td class="cell-icon"><a class="type-icon type-ice" href="/type/ice">Ice</a></td><td class="cell-icon"><i class="icon-move-cat special" title="Special">Special</i></td> <td class="num">65</td> <td class="num">100</td> <td class="num">20</td> 
+				<td class="cell-icon-string"><a class="ent-name" h>Aurora Beam</a></td><td class="cell-icon"><a class="type-icon type-ice">Ice</a></td><td class="cell-icon"><i class="icon-move-cat special" title="Special">Special</i></td> <td class="num">65</td> <td class="num">100</td> <td class="num">20</td> 
 				<td class="long-text">May lower opponent's Attack.</td>
 			</tr><tr class="odd">
-				<td class="cell-icon-string"><a class="ent-name" href="/move/barrage" title="View details for Barrage">Barrage</a></td><td class="cell-icon"><a class="type-icon type-normal" href="/type/normal">Normal</a></td><td class="cell-icon"><i class="icon-move-cat physical" title="Physical">Physical</i></td> <td class="num">15</td> <td class="num">85</td> <td class="num">20</td> 
+				<td class="cell-icon-string"><a class="ent-name" >Barrage</a></td><td class="cell-icon"><a class="type-icon type-normal" >Normal</a></td><td class="cell-icon"><i class="icon-move-cat physical" title="Physical">Physical</i></td> <td class="num">15</td> <td class="num">85</td> <td class="num">20</td> 
 				<td class="long-text">Hits 2-5 times in one turn.</td>
 			</tr><tr class="even">
-				<td class="cell-icon-string"><a class="ent-name" href="/move/barrier" title="View details for Barrier">Barrier</a></td><td class="cell-icon"><a class="type-icon type-psychic" href="/type/psychic">Psychic</a></td><td class="cell-icon"><i class="icon-move-cat status" title="Status">Status</i></td> <td class="num">-</td> <td class="num">-</td> <td class="num">20</td> 
+				<td class="cell-icon-string"><a class="ent-name">Barrier</a></td><td class="cell-icon"><a class="type-icon type-psychic" >Psychic</a></td><td class="cell-icon"><i class="icon-move-cat status" title="Status">Status</i></td> <td class="num">-</td> <td class="num">-</td> <td class="num">20</td> 
 				<td class="long-text">Sharply raises user's Defense.</td>
 			</tr><tr class="odd">
-				<td class="cell-icon-string"><a class="ent-name" href="/move/bide" title="View details for Bide">Bide</a></td><td class="cell-icon"><a class="type-icon type-normal" href="/type/normal">Normal</a></td><td class="cell-icon"><i class="icon-move-cat physical" title="Physical">Physical</i></td> <td class="num">-</td> <td class="num">-</td> <td class="num">10</td> 
+				<td class="cell-icon-string"><a class="ent-name" >Bide</a></td><td class="cell-icon"><a class="type-icon type-normal" >Normal</a></td><td class="cell-icon"><i class="icon-move-cat physical" title="Physical">Physical</i></td> <td class="num">-</td> <td class="num">-</td> <td class="num">10</td> 
 				<td class="long-text">User takes damage for two turns then strikes back double.</td>
 			</tr><tr class="even">
-				<td class="cell-icon-string"><a class="ent-name" href="/move/bind" title="View details for Bind">Bind</a></td><td class="cell-icon"><a class="type-icon type-normal" href="/type/normal">Normal</a></td><td class="cell-icon"><i class="icon-move-cat physical" title="Physical">Physical</i></td> <td class="num">15</td> <td class="num">85</td> <td class="num">20</td> 
+				<td class="cell-icon-string"><a class="ent-name" >Bind</a></td><td class="cell-icon"><a class="type-icon type-normal" >Normal</a></td><td class="cell-icon"><i class="icon-move-cat physical" title="Physical">Physical</i></td> <td class="num">15</td> <td class="num">85</td> <td class="num">20</td> 
 				<td class="long-text">Traps opponent, damaging them for 4-5 turns.</td>
 			</tr><tr class="odd">
-				<td class="cell-icon-string"><a class="ent-name" href="/move/bite" title="View details for Bite">Bite</a></td><td class="cell-icon"><a class="type-icon type-dark" href="/type/dark">Dark</a></td><td class="cell-icon"><i class="icon-move-cat physical" title="Physical">Physical</i></td> <td class="num">60</td> <td class="num">100</td> <td class="num">25</td> 
+				<td class="cell-icon-string"><a class="ent-name" >Bite</a></td><td class="cell-icon"><a class="type-icon type-dark" >Dark</a></td><td class="cell-icon"><i class="icon-move-cat physical" title="Physical">Physical</i></td> <td class="num">60</td> <td class="num">100</td> <td class="num">25</td> 
 				<td class="long-text">May cause flinching.</td>
 			</tr><tr class="even">
-				<td class="cell-icon-string"><a class="ent-name" href="/move/blizzard" title="View details for Blizzard">Blizzard</a></td><td class="cell-icon"><a class="type-icon type-ice" href="/type/ice">Ice</a></td><td class="cell-icon"><i class="icon-move-cat special" title="Special">Special</i></td> <td class="num">110</td> <td class="num">70</td> <td class="num">5</td> 
+				<td class="cell-icon-string"><a class="ent-name" >Blizzard</a></td><td class="cell-icon"><a class="type-icon type-ice">Ice</a></td><td class="cell-icon"><i class="icon-move-cat special" title="Special">Special</i></td> <td class="num">110</td> <td class="num">70</td> <td class="num">5</td> 
 				<td class="long-text">May freeze opponent.</td>
 			</tr><tr class="odd">
-				<td class="cell-icon-string"><a class="ent-name" href="/move/body-slam" title="View details for Body Slam">Body Slam</a></td><td class="cell-icon"><a class="type-icon type-normal" href="/type/normal">Normal</a></td><td class="cell-icon"><i class="icon-move-cat physical" title="Physical">Physical</i></td> <td class="num">85</td> <td class="num">100</td> <td class="num">15</td> 
+				<td class="cell-icon-string"><a class="ent-name" >Body Slam</a></td><td class="cell-icon"><a class="type-icon type-normal" >Normal</a></td><td class="cell-icon"><i class="icon-move-cat physical" title="Physical">Physical</i></td> <td class="num">85</td> <td class="num">100</td> <td class="num">15</td> 
 				<td class="long-text">May paralyze opponent.</td>
 			</tr><tr class="even">
-				<td class="cell-icon-string"><a class="ent-name" href="/move/bone-club" title="View details for Bone Club">Bone Club</a></td><td class="cell-icon"><a class="type-icon type-ground" href="/type/ground">Ground</a></td><td class="cell-icon"><i class="icon-move-cat physical" title="Physical">Physical</i></td> <td class="num">65</td> <td class="num">85</td> <td class="num">20</td> 
+				<td class="cell-icon-string"><a class="ent-name" >Bone Club</a></td><td class="cell-icon"><a class="type-icon type-ground" >Ground</a></td><td class="cell-icon"><i class="icon-move-cat physical" title="Physical">Physical</i></td> <td class="num">65</td> <td class="num">85</td> <td class="num">20</td> 
 				<td class="long-text">May cause flinching.</td>
 			</tr><tr class="odd">
-				<td class="cell-icon-string"><a class="ent-name" href="/move/bonemerang" title="View details for Bonemerang">Bonemerang</a></td><td class="cell-icon"><a class="type-icon type-ground" href="/type/ground">Ground</a></td><td class="cell-icon"><i class="icon-move-cat physical" title="Physical">Physical</i></td> <td class="num">50</td> <td class="num">90</td> <td class="num">10</td> 
+				<td class="cell-icon-string"><a class="ent-name">Bonemerang</a></td><td class="cell-icon"><a class="type-icon type-ground" >Ground</a></td><td class="cell-icon"><i class="icon-move-cat physical" title="Physical">Physical</i></td> <td class="num">50</td> <td class="num">90</td> <td class="num">10</td> 
 				<td class="long-text">Hits twice in one turn.</td>
 			</tr><tr class="even">
-				<td class="cell-icon-string"><a class="ent-name" href="/move/bubble" title="View details for Bubble">Bubble</a></td><td class="cell-icon"><a class="type-icon type-water" href="/type/water">Water</a></td><td class="cell-icon"><i class="icon-move-cat special" title="Special">Special</i></td> <td class="num">40</td> <td class="num">100</td> <td class="num">30</td> 
+				<td class="cell-icon-string"><a class="ent-name">Bubble</a></td><td class="cell-icon"><a class="type-icon type-water">Water</a></td><td class="cell-icon"><i class="icon-move-cat special" title="Special">Special</i></td> <td class="num">40</td> <td class="num">100</td> <td class="num">30</td> 
 				<td class="long-text">May lower opponent's Speed.</td>
 			</tr><tr class="odd">
-				<td class="cell-icon-string"><a class="ent-name" href="/move/bubble-beam" title="View details for Bubble Beam">Bubble Beam</a></td><td class="cell-icon"><a class="type-icon type-water" href="/type/water">Water</a></td><td class="cell-icon"><i class="icon-move-cat special" title="Special">Special</i></td> <td class="num">65</td> <td class="num">100</td> <td class="num">20</td> 
+				<td class="cell-icon-string"><a class="ent-name" >Bubble Beam</a></td><td class="cell-icon"><a class="type-icon type-water" >Water</a></td><td class="cell-icon"><i class="icon-move-cat special" title="Special">Special</i></td> <td class="num">65</td> <td class="num">100</td> <td class="num">20</td> 
 				<td class="long-text">May lower opponent's Speed.</td>
 			</tr><tr class="even">
-				<td class="cell-icon-string"><a class="ent-name" href="/move/clamp" title="View details for Clamp">Clamp</a></td><td class="cell-icon"><a class="type-icon type-water" href="/type/water">Water</a></td><td class="cell-icon"><i class="icon-move-cat physical" title="Physical">Physical</i></td> <td class="num">35</td> <td class="num">85</td> <td class="num">10</td> 
+				<td class="cell-icon-string"><a class="ent-name" >Clamp</a></td><td class="cell-icon"><a class="type-icon type-water" >Water</a></td><td class="cell-icon"><i class="icon-move-cat physical" title="Physical">Physical</i></td> <td class="num">35</td> <td class="num">85</td> <td class="num">10</td> 
 				<td class="long-text">Traps opponent, damaging them for 4-5 turns.</td>
 			</tr><tr class="odd">
-				<td class="cell-icon-string"><a class="ent-name" href="/move/comet-punch" title="View details for Comet Punch">Comet Punch</a></td><td class="cell-icon"><a class="type-icon type-normal" href="/type/normal">Normal</a></td><td class="cell-icon"><i class="icon-move-cat physical" title="Physical">Physical</i></td> <td class="num">18</td> <td class="num">85</td> <td class="num">15</td> 
+				<td class="cell-icon-string"><a class="ent-name">Comet Punch</a></td><td class="cell-icon"><a class="type-icon type-normal">Normal</a></td><td class="cell-icon"><i class="icon-move-cat physical" title="Physical">Physical</i></td> <td class="num">18</td> <td class="num">85</td> <td class="num">15</td> 
 				<td class="long-text">Hits 2-5 times in one turn.</td>
 			</tr><tr class="even">
 				<td class="cell-icon-string"><a class="ent-name" href="/move/confuse-ray" title="View details for Confuse Ray">Confuse Ray</a></td><td class="cell-icon"><a class="type-icon type-ghost" href="/type/ghost">Ghost</a></td><td class="cell-icon"><i class="icon-move-cat status" title="Status">Status</i></td> <td class="num">-</td> <td class="num">100</td> <td class="num">10</td> 
