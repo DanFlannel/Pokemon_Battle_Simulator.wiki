@@ -1,5 +1,7 @@
 # Generation1 Attacks
-The links font work so dont click on them
+For a full detailed list look [here](http://pokemondb.net/move/generation/1)
+The links don't work so don't click on them
+
 <div style="visibility: hidden;" class="table-disabled"></div><table id="moves" class="data-table wide-table">
 		<thead>
 			<tr>
