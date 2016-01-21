@@ -1,76 +1,103 @@
 ##Generation 1 Pokémon
 
-001
-Bulbasaur
-Grass • Poison
+<table>
+<tr><td>Pokedex Number</td>
+<td>Name</td>
+<td>Type1</td>
+<td>Type2</td></tr>
 
- 002
-Ivysaur
-Grass • Poison
+<tr><td>001</td>
+<td>Bulbasaur</td>
+<td>Grass </td>
+<td>Poison</td></tr>
 
- 003
-Venusaur
-Grass • Poison
+<tr><td>002</td>
+<td>Ivysaur</td>
+<td>Grass </td>
+<td>Poison</td></tr>
 
- 004
-Charmander
-Fire
+<tr><td>003</td>
+<td>Venusaur</td>
+<td>Grass </td>
+<td>Poison</td></tr>
 
- 005
-Charmeleon
-Fire
+<tr><td>004</td>
+<td>Charmander</td>
+<td>Fire</td>
+<td> - </td></tr>
 
- 006
-Charizard
-Fire • Flying
+<tr><td>005</td>
+<td>Charmeleon</td>
+<td>Fire</td>
+<td> - </td></tr>
 
- 007
-Squirtle
-Water
+<tr><td>006</td>
+<td>Charizard</td>
+<td>Fire</td>
+<td>Flying</td></tr>
 
- 008
-Wartortle
-Water
+<tr><td>007</td>
+<td>Squirtle</td>
+<td>Water</td>
+<td> - </td></tr>
 
- 009
-Blastoise
-Water
+<tr><td>008</td>
+<td>Wartortle</td>
+<td>Water</td>
+<td> - </td></tr>
 
- 010
-Caterpie
-Bug
+<tr><td>009</td>
+<td>Blastoise</td>
+<td>Water</td>
+<td> - </td></tr>
 
- 011
-Metapod
-Bug
+<tr><td>010</td>
+<td>Caterpie</td>
+<td>Bug</td>
+<td> - </td></tr>
 
- 012
-Butterfree
-Bug • Flying
 
- 013
-Weedle
-Bug • Poison
+<tr><td>011</td>
+<td>Metapod</td>
+<td>Bug</td>
+<td> - </td></tr>
 
- 014
-Kakuna
-Bug • Poison
+<tr><td>012</td>
+<td>Butterfree</td>
+<td>Bug</td>
+<td>Flying</td></tr>
 
- 015
-Beedrill
-Bug • Poison
+<tr><td>013</td>
+<td>Weedle</td>
+<td>Bug</td>
+<td>Poison</td></tr>
 
- 016
-Pidgey
-Normal • Flying
+<tr><td>014</td>
+<td>Kakuna</td>
+<td>Bug</td>
+<td>Poison</td></tr>
 
- 017
-Pidgeotto
-Normal • Flying
 
- 018
-Pidgeot
-Normal • Flying
+<tr><td>015</td>
+<td>Beedrill</td>
+<td>Bug</td>
+<td>Poison</td></tr>
+
+<tr><td>016</td>
+<td>Pidgey</td>
+<td>Normal</td>
+<td>Flying</td></tr>
+
+<tr><td>017</td>
+<td>Pidgeotto</td>
+<td>Normal</td>
+<td>Flying</td></tr>
+
+<tr><td>018</td>
+<td>Pidgeot</td>
+<td>Normal</td>
+<td>Flying</td></tr>
+</table>
 
  019
 Rattata
