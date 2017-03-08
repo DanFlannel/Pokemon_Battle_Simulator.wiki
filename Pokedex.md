@@ -97,536 +97,669 @@
 <td>Pidgeot</td>
 <td>Normal</td>
 <td>Flying</td></tr>
-</table>
 
- 019
-Rattata
-Normal
-
- 020
-Raticate
-Normal
-
- 021
-Spearow
-Normal • Flying
-
- 022
-Fearow
-Normal • Flying
-
- 023
-Ekans
-Poison
-
- 024
-Arbok
-Poison
-
- 025
-Pikachu
-Electric
-
- 026
-Raichu
-Electric
-
- 027
-Sandshrew
-Ground
-
- 028
-Sandslash
-Ground
-
- 029
-Nidoran♀
-Poison
-
- 030
-Nidorina
-Poison
-
- 031
-Nidoqueen
-Poison • Ground
-
- 032
-Nidoran♂
-Poison
-
- 033
-Nidorino
-Poison
-
- 034
-Nidoking
-Poison • Ground
-
- 035
-Clefairy
-Fairy
-
- 036
-Clefable
-Fairy
-
- 037
-Vulpix
-Fire
-
- 038
-Ninetales
-Fire
-
- 039
-Jigglypuff
-Normal • Fairy
-
- 040
-Wigglytuff
-Normal • Fairy
-
- 041
-Zubat
-Poison • Flying
-
- 042
-Golbat
-Poison • Flying
-
- 043
-Oddish
-Grass • Poison
-
- 044
-Gloom
-Grass • Poison
-
- 045
-Vileplume
-Grass • Poison
-
- 046
-Paras
-Bug • Grass
-
- 047
-Parasect
-Bug • Grass
-
- 048
-Venonat
-Bug • Poison
-
- 049
-Venomoth
-Bug • Poison
-
- 050
-Diglett
-Ground
-
- 051
-Dugtrio
-Ground
-
- 052
-Meowth
-Normal
-
- 053
-Persian
-Normal
-
- 054
-Psyduck
-Water
-
- 055
-Golduck
-Water
-
- 056
-Mankey
-Fighting
-
- 057
-Primeape
-Fighting
-
- 058
-Growlithe
-Fire
-
- 059
-Arcanine
-Fire
-
- 060
-Poliwag
-Water
-
- 061
-Poliwhirl
-Water
-
- 062
-Poliwrath
-Water • Fighting
-
- 063
-Abra
-Psychic
-
- 064
-Kadabra
-Psychic
-
- 065
-Alakazam
-Psychic
-
- 066
-Machop
-Fighting
-
- 067
-Machoke
-Fighting
-
- 068
-Machamp
-Fighting
-
- 069
-Bellsprout
-Grass • Poison
-
- 070
-Weepinbell
-Grass • Poison
-
- 071
-Victreebel
-Grass • Poison
-
- 072
-Tentacool
-Water • Poison
-
- 073
-Tentacruel
-Water • Poison
-
- 074
-Geodude
-Rock • Ground
-
- 075
-Graveler
-Rock • Ground
-
- 076
-Golem
-Rock • Ground
-
- 077
-Ponyta
-Fire
-
- 078
-Rapidash
-Fire
-
- 079
-Slowpoke
-Water • Psychic
-
- 080
-Slowbro
-Water • Psychic
-
- 081
-Magnemite
-Electric • Steel
-
- 082
-Magneton
-Electric • Steel
-
- 083
-Farfetch'd
-Normal • Flying
-
- 084
-Doduo
-Normal • Flying
-
- 085
-Dodrio
-Normal • Flying
-
- 086
-Seel
-Water
-
- 087
-Dewgong
-Water • Ice
-
- 088
-Grimer
-Poison
-
- 089
-Muk
-Poison
-
- 090
-Shellder
-Water
-
- 091
-Cloyster
-Water • Ice
-
- 092
-Gastly
-Ghost • Poison
-
- 093
-Haunter
-Ghost • Poison
-
- 094
-Gengar
-Ghost • Poison
-
- 095
-Onix
-Rock • Ground
-
- 096
-Drowzee
-Psychic
-
- 097
-Hypno
-Psychic
-
- 098
-Krabby
-Water
-
- 099
-Kingler
-Water
-
- 100
-Voltorb
-Electric
-
- 101
-Electrode
-Electric
-
- 102
-Exeggcute
-Grass • Psychic
-
- 103
-Exeggutor
-Grass • Psychic
-
- 104
-Cubone
-Ground
-
- 105
-Marowak
-Ground
-
- 106
-Hitmonlee
-Fighting
-
- 107
-Hitmonchan
-Fighting
-
- 108
-Lickitung
-Normal
-
- 109
-Koffing
-Poison
-
- 110
-Weezing
-Poison
-
- 111
-Rhyhorn
-Ground • Rock
-
- 112
-Rhydon
-Ground • Rock
-
- 113
-Chansey
-Normal
-
- 114
-Tangela
-Grass
-
- 115
-Kangaskhan
-Normal
-
- 116
-Horsea
-Water
-
- 117
-Seadra
-Water
-
- 118
-Goldeen
-Water
-
- 119
-Seaking
-Water
-
- 120
-Staryu
-Water
-
- 121
-Starmie
-Water • Psychic
-
- 122
-Mr. Mime
-Psychic • Fairy
-
- 123
-Scyther
-Bug • Flying
-
- 124
-Jynx
-Ice • Psychic
-
- 125
-Electabuzz
-Electric
-
- 126
-Magmar
-Fire
-
- 127
-Pinsir
-Bug
-
- 128
-Tauros
-Normal
-
- 129
-Magikarp
-Water
-
- 130
-Gyarados
-Water • Flying
-
- 131
-Lapras
-Water • Ice
-
- 132
-Ditto
-Normal
-
- 133
-Eevee
-Normal
-
- 134
-Vaporeon
-Water
-
- 135
-Jolteon
-Electric
-
- 136
-Flareon
-Fire
-
- 137
-Porygon
-Normal
-
- 138
-Omanyte
-Rock • Water
-
- 139
-Omastar
-Rock • Water
-
- 140
-Kabuto
-Rock • Water
-
- 141
-Kabutops
-Rock • Water
-
- 142
-Aerodactyl
-Rock • Flying
-
- 143
-Snorlax
-Normal
-
- 144
-Articuno
-Ice • Flying
-
- 145
-Zapdos
-Electric • Flying
-
- 146
-Moltres
-Fire • Flying
-
- 147
-Dratini
-Dragon
-
- 148
-Dragonair
-Dragon
-
- 149
-Dragonite
-Dragon • Flying
-
- 150
-Mewtwo
-Psychic
+<tr><td>019</td>
+<td>Rattata</td>
+<td>Normal</td>
+<td> - </td></tr>
+
+<tr><td>020</td>
+<td>Raticate</td>
+<td>Normal</td>
+<td> - </td></tr>
  
-151
-Mew
-Psychic
+<tr><td>021</td>
+<td>Spearow</td>
+<td>Normal</td>
+<td>Flying</td>
+
+<tr><td>022</td>
+<td>Fearow</td>
+<td>Normal</td>
+<td>Flying</td>
+
+<tr><td>023</td>
+<td>Ekans</td>
+<td>Poison</td>
+<td> - </td></tr>
+ 
+<tr><td>024</td>
+<td>Arbok</td>
+<td>Poison</td>
+<td> - </td></tr>
+
+<tr><td>025</td>
+<td>Pikachu</td>
+<td>Electric</td>
+<td> - </td></tr>
+
+<tr><td>026</td>
+<td>Raichu</td>
+<td>Electric</td>
+<td> - </td></tr>
+
+<tr><td>027</td>
+<td>Sandshrew</td>
+<td>Ground</td>
+<td> - </td></tr>
+
+<tr><td>028</td>
+<td>Sandslash</td>
+<td>Ground</td>
+<td> - </td></tr>
+
+<tr><td>029</td>
+<td>Nidoran♀</td>
+<td>Poison</td>
+<td> - </td></tr>
+
+<tr><td>030</td>
+<td>Nidorina</td>
+<td>Poison</td>
+<td> - </td></tr>
+
+<tr><td>031</td>
+<td>Nidoqueen</td>
+<td>Poison</td>
+<td>Ground</td></tr>
+
+<tr><td>032</td>
+<td>Nidoran♂</td>
+<td>Poison</td>
+<td> - </td></tr>
+
+<tr><td>033</td>
+<td>Nidorino</td>
+<td>Poison</td>
+<td> - </td></tr>
+
+<tr><td>034</td>
+<td>Nidoking</td>
+<td>Poison</td>
+<td>Ground</td></tr>
+
+<tr><td>035</td>
+<td>Clefairy</td>
+<td>Fairy</td>
+<td> - </td></tr>
+
+<tr><td>036</td>
+<td>Clefable</td>
+<td>Fairy</td>
+<td> - </td></tr>
+
+<tr><td>037</td>
+<td>Vulpix</td>
+<td>Fire</td>
+<td> - </td></tr>
+
+<tr><td>038</td>
+<td>Ninetales</td>
+<td>Fire</td>
+<td> - </td></tr>
+
+<tr><td>039</td>
+<td>Jigglypuff</td>
+<td>Normal</td>
+<td>Fairy</td></tr>
+
+<tr><td>040</td>
+<td>Wigglytuff</td>
+<td>Normal</td>
+<td>Fairy</td></tr>
+
+<tr><td>041</td>
+<td>Zubat</td>
+<td>Poison</td>
+<td>Flying</td></tr>
+
+<tr><td>042</td>
+<td>Golbat</td>
+<td>Poison</td>
+<td>Flying</td></tr>
+
+<tr><td>043</td>
+<td>Oddish</td>
+<td>Grass</td>
+<td>Poison</td></tr>
+
+<tr><td>044</td>
+<td>Gloom</td>
+<td>Grass</td>
+<td>Poison</td></tr>
+
+<tr><td>045</td>
+<td>Vileplume</td>
+<td>Grass</td>
+<td>Poison</td></tr>
+
+<tr><td>046</td>
+<td>Paras</td>
+<td>Bug</td>
+<td>Grass</td></tr>
+
+<tr><td>047</td>
+<td>Parasect</td>
+<td>Bug</td>
+<td>Grass</td></tr>
+
+<tr><td>048</td>
+<td>Venonat</td>
+<td>Bug</td>
+<td>Poison</td></tr>
+
+<tr><td>049</td>
+<td>Venomoth</td>
+<td>Bug</td>
+<td>Poison</td></tr>
+
+<tr><td>050</td>
+<td>Diglett</td>
+<td>Ground</td>
+<td> - </td></tr>
+
+<tr><td>051</td>
+<td>Dugtrio</td>
+<td>Ground</td>
+<td> - </td></tr>
+ 
+<tr><td> 052</td>
+<td>Meowth</td>
+<td>Normal</td>
+<td> - </td></tr>
+ 
+<tr><td>053</td>
+<td>Persian</td>
+<td>Normal</td>
+<td> - </td></tr>
+ 
+<tr><td>054</td>
+<td>Psyduck</td>
+<td>Water</td>
+<td> - </td></tr>
+ 
+<tr><td>055</td>
+<td>Golduck</td>
+<td>Water</td>
+<td> - </td></tr>
+ 
+<tr><td>056</td>
+<td>Mankey</td>
+<td>Fighting</td>
+<td> - </td></tr>
+ 
+<tr><td>057</td>
+<td>Primeape</td>
+<td>Fighting</td>
+<td> - </td></tr>
+ 
+<tr><td>058</td>
+<td>Growlithe</td>
+<td>Fire</td>
+<td> - </td></tr>
+ 
+<tr><td>059</td>
+<td>Arcanine</td>
+<td>Fire</td>
+<td> - </td></tr>
+ 
+<tr><td>060</td>
+<td>Poliwag</td>
+<td>Water</td>
+<td> - </td></tr>
+ 
+<tr><td>061</td>
+<td>Poliwhirl</td>
+<td>Water</td>
+<td> - </td></tr>
+ 
+<tr><td>062</td>
+<td>Poliwrath</td>
+<td>Water</td>
+<td>Fighting</td></tr>
+
+<tr><td>063</td>
+<td>Abra</td>
+<td>Psychic</td>
+<td> - </td></tr>
+ 
+<tr><td>064</td>
+<td>Kadabra</td>
+<td>Psychic</td>
+<td> - </td></tr>
+ 
+<tr><td>065</td>
+<td>Alakazam</td>
+<td>Psychic</td>
+<td> - </td></tr>
+ 
+<tr><td>066</td>
+<td>Machop</td>
+<td>Fighting</td>
+<td> - </td></tr>
+ 
+<tr><td>067</td>
+<td>Machoke</td>
+<td>Fighting</td>
+<td> - </td></tr>
+ 
+<tr><td>068</td>
+<td>Machamp</td>
+<td>Fighting</td>
+<td> - </td></tr>
+ 
+<tr><td>069</td>
+<td>Bellsprout</td>
+<td>Grass</td>
+<td>Poison</td></tr>
+
+<tr><td>070</td>
+<td>Weepinbell</td>
+<td>Grass</td>
+<td>Poison</td></tr>
+
+<tr><td>071</td>
+<td>Victreebel</td>
+<td>Grass</td>
+<td>Poison</td></tr>
+
+<tr><td>072</td>
+<td>Tentacool</td>
+<td>Water</td>
+<td>Poison</td></tr>
+
+<tr><td>073</td>
+<td>Tentacruel</td>
+<td>Water</td>
+<td>Poison</td></tr>
+
+<tr><td>074</td>
+<td>Geodude</td>
+<td>Rock</td>
+<td>Ground</td></tr>
+
+<tr><td>075</td>
+<td>Graveler</td>
+<td>Rock</td>
+<td>Ground</td></tr>
+
+<tr><td>076</td>
+<td>Golem</td>
+<td>Rock</td>
+<td>Ground</td></tr>
+
+<tr><td>077</td>
+<td>Ponyta</td>
+<td>Fire</td>
+<td> - </td></tr>
+ 
+<tr><td>078</td>
+<td>Rapidash</td>
+<td>Fire</td>
+<td> - </td></tr>
+ 
+<tr><td>079</td>
+<td>Slowpoke</td>
+<td>Water</td>
+<td>Psychic</td></tr>
+
+<tr><td>080</td>
+<td>Slowbro</td>
+<td>Water</td>
+<td>Psychic</td></tr>
+
+<tr><td>081</td>
+<td>Magnemite</td>
+<td>Electric</td>
+<td>Steel</td></tr>
+
+<tr><td>082</td>
+<td>Magneton</td>
+<td>Electric</td>
+<td>Steel</td></tr>
+
+<tr><td>083</td>
+<td>Farfetch'd</td>
+<td>Normal</td>
+<td>Flying</td></tr>
+
+<tr><td>084</td>
+<td>Doduo</td>
+<td>Normal</td>
+<td>Flying</td></tr>
+
+<tr><td>085</td>
+<td>Dodrio</td>
+<td>Normal</td>
+<td>Flying</td></tr>
+
+<tr><td>086</td>
+<td>Seel</td>
+<td>Water</td>
+<td> - </td></tr>
+ 
+<tr><td>087</td>
+<td>Dewgong</td>
+<td>Water</td>
+<td>Ice</td></tr>
+
+<tr><td>088</td>
+<td>Grimer</td>
+<td>Poison</td>
+<td> - </td></tr>
+ 
+<tr><td>089</td>
+<td>Muk</td>
+<td>Poison</td>
+<td> - </td></tr>
+ 
+<tr><td>090</td>
+<td>Shellder</td>
+<td>Water</td>
+<td> - </td></tr>
+ 
+<tr><td>091</td>
+<td>Cloyster</td>
+<td>Water</td>
+<td>Ice</td></tr>
+
+<tr><td>092</td>
+<td>Gastly</td>
+<td>Ghost</td>
+<td>Poison</td></tr>
+
+<tr><td>093</td>
+<td>Haunter</td>
+<td>Ghost</td>
+<td>Poison</td></tr>
+
+<tr><td>094</td>
+<td>Gengar</td>
+<td>Ghost</td>
+<td>Poison</td></tr>
+
+<tr><td>095</td>
+<td>Onix</td>
+<td>Rock</td>
+<td>Ground</td></tr>
+
+<tr><td>096</td>
+<td>Drowzee</td>
+<td>Psychic</td>
+<td> - </td></tr>
+ 
+<tr><td>097</td>
+<td>Hypno</td>
+<td>Psychic</td>
+<td> - </td></tr>
+ 
+<tr><td>098</td>
+<td>Krabby</td>
+<td>Water</td>
+<td> - </td></tr>
+ 
+<tr><td>099</td>
+<td>Kingler</td>
+<td>Water</td>
+<td> - </td></tr>
+ 
+<tr><td>100</td>
+<td>Voltorb</td>
+<td>Electric</td>
+<td> - </td></tr>
+ 
+<tr><td>101</td>
+<td>Electrode</td>
+<td>Electric</td>
+<td> - </td></tr>
+ 
+<tr><td>102</td>
+<td>Exeggcute</td>
+<td>Grass</td>
+<td>Psychic</td></tr>
+
+<tr><td>103</td>
+<td>Exeggutor</td>
+<td>Grass</td>
+<td>Psychic</td></tr>
+
+<tr><td>104</td>
+<td>Cubone</td>
+<td>Ground</td>
+<td> - </td></tr>
+ 
+<tr><td>105</td>
+<td>Marowak</td>
+<td>Ground</td>
+<td> - </td></tr>
+ 
+<tr><td>106</td>
+<td>Hitmonlee</td>
+<td>Fighting</td>
+<td> - </td></tr>
+ 
+<tr><td>107</td>
+<td>Hitmonchan</td>
+<td>Fighting</td>
+<td> - </td></tr>
+ 
+<tr><td>108</td>
+<td>Lickitung</td>
+<td>Normal</td>
+<td> - </td></tr>
+ 
+<tr><td>109</td>
+<td>Koffing</td>
+<td>Poison</td>
+<td> - </td></tr>
+ 
+<tr><td>110</td>
+<td>Weezing</td>
+<td>Poison</td>
+<td> - </td></tr>
+ 
+<tr><td>111</td>
+<td>Rhyhorn</td>
+<td>Ground</td>
+<td>Rock</td></tr>
+
+<tr><td>112</td>
+<td>Rhydon</td>
+<td>Ground</td>
+<td>Rock</td></tr>
+
+<tr><td>113</td>
+<td>Chansey</td>
+<td>Normal</td>
+<td> - </td></tr>
+ 
+<tr><td>114</td>
+<td>Tangela</td>
+<td>Grass</td>
+<td> - </td></tr>
+ 
+<tr><td>115</td>
+<td>Kangaskhan</td>
+<td>Normal</td>
+<td> - </td></tr>
+ 
+<tr><td>116</td>
+<td>Horsea</td>
+<td>Water</td>
+<td> - </td></tr>
+ 
+<tr><td>117</td>
+<td>Seadra</td>
+<td>Water</td>
+<td> - </td></tr>
+ 
+<tr><td>118</td>
+<td>Goldeen</td>
+<td>Water</td>
+<td> - </td></tr>
+ 
+<tr><td>119</td>
+<td>Seaking</td>
+<td>Water</td>
+<td> - </td></tr>
+ 
+<tr><td>120</td>
+<td>Staryu</td>
+<td>Water</td>
+<td> - </td></tr>
+ 
+<tr><td>121</td>
+<td>Starmie</td>
+<td>Water</td>
+<td>Psychic</td></tr>
+
+<tr><td>122</td>
+<td>Mr. Mime</td>
+<td>Psychic</td>
+<td>Fairy</td></tr>
+
+<tr><td>123</td>
+<td>Scyther</td>
+<td>Bug</td>
+<td>Flying</td></tr>
+
+<tr><td>124</td>
+<td>Jynx</td>
+<td>Ice</td>
+<td>Psychic</td></tr>
+
+<tr><td>125</td>
+<td>Electabuzz</td>
+<td>Electric</td>
+<td> - </td></tr>
+ 
+<tr><td>126</td>
+<td>Magmar</td>
+<td>Fire</td>
+<td> - </td></tr>
+ 
+<tr><td>127</td>
+<td>Pinsir</td>
+<td>Bug</td>
+<td> - </td></tr>
+ 
+<tr><td>128</td>
+<td>Tauros</td>
+<td>Normal</td>
+<td> - </td></tr>
+ 
+<tr><td>129</td>
+<td>Magikarp</td>
+<td>Water</td>
+<td> - </td></tr>
+ 
+<tr><td>130</td>
+<td>Gyarados</td>
+<td>Water</td>
+<td>Flying</td></tr>
+
+<tr><td>131</td>
+<td>Lapras</td>
+<td>Water</td>
+<td>Ice</td></tr>
+
+<tr><td>132</td>
+<td>Ditto</td>
+<td>Normal</td>
+<td> - </td></tr>
+ 
+<tr><td>133</td>
+<td>Eevee</td>
+<td>Normal</td>
+<td> - </td></tr>
+ 
+<tr><td>134</td>
+<td>Vaporeon</td>
+<td>Water</td>
+<td> - </td></tr>
+ 
+<tr><td>135</td>
+<td>Jolteon</td>
+<td>Electric</td>
+<td> - </td></tr>
+ 
+<tr><td>136</td>
+<td>Flareon</td>
+<td>Fire</td>
+<td> - </td></tr>
+ 
+<tr><td>137</td>
+<td>Porygon</td>
+<td>Normal</td>
+<td> - </td></tr>
+ 
+<tr><td>138</td>
+<td>Omanyte</td>
+<td>Rock</td>
+<td>Water</td></tr>
+
+<tr><td>139</td>
+<td>Omastar</td>
+<td>Rock</td>
+<td>Water</td></tr>
+
+<tr><td>140</td>
+<td>Kabuto</td>
+<td>Rock</td>
+<td>Water</td></tr>
+
+<tr><td>141</td>
+<td>Kabutops</td>
+<td>Rock</td>
+<td>Water</td></tr>
+
+<tr><td>142</td>
+<td>Aerodactyl</td>
+<td>Rock</td>
+<td>Flying</td></tr>
+
+<tr><td>143</td>
+<td>Snorlax</td>
+<td>Normal</td>
+<td> - </td></tr>
+ 
+<tr><td>144</td>
+<td>Articuno</td>
+<td>Ice</td>
+<td>Flying</td></tr>
+
+<tr><td>145</td>
+<td>Zapdos</td>
+<td>Electric</td>
+<td>Flying</td></tr>
+
+<tr><td>146</td>
+<td>Moltres</td>
+<td>Fire</td>
+<td>Flying</td></tr>
+
+<tr><td>147</td>
+<td>Dratini</td>
+<td>Dragon</td>
+<td> - </td></tr>
+ 
+<tr><td>148</td>
+<td>Dragonair</td>
+<td>Dragon</td>
+<td> - </td></tr>
+ 
+<tr><td>149</td>
+<td>Dragonite</td>
+<td>Dragon</td>
+<td>Flying</td></tr>
+
+<tr><td>150</td>
+<td>Mewtwo</td>
+<td>Psychic</td>
+<td> - </td></tr>
+
+<tr><td>151</td>
+<td>Mew</td>
+<td>Psychic</td>
+<td> - </td></tr>
+</table>
