@@ -1,4 +1,4 @@
-##Generation 1 Pokémon
+<h1>Generation 1 Pokémon</h1>
 
 <table>
 <tr><td>Pokedex Number</td>
